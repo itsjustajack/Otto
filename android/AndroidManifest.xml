@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.otto.app">
+
+    <!-- INTERNET is needed for the PC brain (llama-server on the user's own
+         PC, plain http on the LAN) and for Online mode (provider with the
+         user's own key). Offline mode makes no network calls.
+         Cleartext IS allowed: the PC brain URL is plain http://.
+         RECORD_AUDIO is for the mic button in chat (voice, phone only,
+         off by default): the browser's SpeechRecognition needs it, and
+         the wrapper grants it to the WebView when the page asks. Voice
+         never starts on its own. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="Otto"
+        android:theme="@android:style/Theme.NoTitleBar"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

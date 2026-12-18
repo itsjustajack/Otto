@@ -1,0 +1,12 @@
+# Never in the repo: keys, keystores, tokens, built apps, personal data.
+*.jks
+keystore-password.txt
+config.json
+*.idsig
+*.apk
+*.zip
+node_modules/
+build-merged/
+build-0.1/
+Otto-win32-x64/
+.DS_Store

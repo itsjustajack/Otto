@@ -1,0 +1,1 @@
+{"description":"Otto — a desktop helper that plans first, one step at a time. Grok Bot-like, offline-first.","devDependencies":{"@electron/packager":"^18.3.6","electron":"^39.2.5"},"main":"main.js","name":"otto","scripts":{"package-win":"electron-packager . Otto --platform=win32 --arch=x64 --out=../otto-desktop-dist --overwrite","start":"electron ."},"version":"0.2.0"}
